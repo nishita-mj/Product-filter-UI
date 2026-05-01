@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Product Explorer</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>🛍 Smart Product Explorer</h1>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="🔍 Search products..." />
+
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="grocery">Grocery</option>
+      </select>
+    </div>
+
+    <div id="products" class="grid"></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
